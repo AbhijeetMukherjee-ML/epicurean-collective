@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Epicurean Collective | Premium Dining Concepts</title>
+  <meta name="description" content="Explore L'Étoile, Kuro Sushi, and The Hearth & Vine. Book reservations and order premium dining online.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Premium Shrinking Header -->
+  <header id="main-header">
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-accent">E</span>PICUREAN <span class="logo-sub">Collective</span>
+      </div>
+      <nav id="main-nav">
+        <button class="nav-link active" data-view="concepts">Our Concepts</button>
+        <button class="nav-link" data-view="menu">Menus & Order</button>
+        <button class="nav-link" data-view="reservations">Reservations</button>
+        <button class="nav-link" data-view="contact">Locations & Hours</button>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" aria-label="Toggle dark/light theme">
+          <svg class="sun-icon" viewBox="0 0 24 24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37c-.39-.39-1.03-.39-1.41 0s-.39 1.03 0 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-12.37c-.39-.39-1.03-.39-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06c.39-.38.39-1.02 0-1.41zM5.99 18.01l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06c.39-.39.39-1.03 0-1.41s-1.02-.39-1.41 0z"/></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24"><path d="M12.3 22h-.1c-5.5 0-10-4.5-10-10C2.2 6.8 6.4 2.5 11.8 2c.5 0 .9.3 1.1.8s.1 1-.3 1.3c-2 1.5-3.1 3.8-3.1 6.3 0 4.1 3.2 7.5 7.2 7.8.5 0 .9.3 1.1.8s0 1-.4 1.3c-1.6 1.4-3.7 2.1-5.1 2.1zm-1.8-17.9C6.8 5 3.8 8.1 3.8 12c0 4.4 3.6 8 8 8 1 0 2.2-.3 3.1-.9-3.2-1.2-5.4-4.3-5.4-7.8.1-2.9 1.4-5.5 3.8-7.2z"/></svg>
+        </button>
+        <button id="cart-btn" class="icon-badge-btn" aria-label="Open cart">
+          <svg viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></svg>
+          <span id="cart-count" class="badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main View Frame -->
+  <main class="container-main">
+
+    <!-- View: Concepts Showcase -->
+    <section id="view-concepts" class="view-panel active">
+      <div class="hero-section">
+        <h1 class="hero-title">A Taste of the Extraordinary</h1>
+        <p class="hero-subtitle">Discover our portfolio of curated culinary destinations, each celebrating unique flavors, textures, and atmospheres.</p>
+      </div>
+      
+      <div class="concepts-grid">
+        <!-- Concepts will be injected dynamically from data.js/app.js -->
+      </div>
+    </section>
+
+    <!-- View: Menu & Ordering -->
+    <section id="view-menu" class="view-panel">
+      <div class="section-header">
+        <h1>Menus & Online Ordering</h1>
+        <p>Explore chef-crafted menus from all of our concepts and order for pickup or delivery.</p>
+      </div>
+
+      <!-- Filters & Scroller -->
+      <div class="menu-navigation">
+        <div class="scroller-container">
+          <div class="scroller menu-concepts-tabs" container-type="scroll-state">
+            <div class="sentinel-top"></div>
+            <button class="filter-tab active" data-concept="all">All Concepts</button>
+            <button class="filter-tab" data-concept="letoile">L'Étoile</button>
+            <button class="filter-tab" data-concept="kuro">Kuro Sushi & Sake</button>
+            <button class="filter-tab" data-concept="hearth">The Hearth & Vine</button>
+            <div class="sentinel-bottom"></div>
+          </div>
+        </div>
+
+        <div class="menu-categories-bar">
+          <button class="cat-btn active" data-category="all">Full Menu</button>
+          <button class="cat-btn" data-category="starters">Starters</button>
+          <button class="cat-btn" data-category="mains">Mains</button>
+          <button class="cat-btn" data-category="desserts">Desserts</button>
+        </div>
+
+        <div class="menu-tags-filters">
+          <span class="filter-label">Filter:</span>
+          <button class="tag-toggle-btn" data-tag="Signature">Chef's Specials</button>
+          <button class="tag-toggle-btn" data-tag="Gluten-Free">Gluten-Free</button>
+          <button class="tag-toggle-btn" data-tag="Vegetarian">Vegetarian</button>
+        </div>
+      </div>
+
+      <!-- Menu Items Grid -->
+      <div id="menu-items-grid" class="menu-items-grid">
+        <!-- Rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- View: Reservations -->
+    <section id="view-reservations" class="view-panel">
+      <div class="reservations-layout">
+        <div class="reservations-form-card glass-card">
+          <h2>Book a Table</h2>
+          <p class="card-subtitle">Choose a concept and secure your table instantly.</p>
+          
+          <form id="reservation-wizard" novalidate>
+            <!-- Step 1: Select Concept -->
+            <div class="form-group">
+              <label for="res-concept">Dining Concept</label>
+              <select id="res-concept" required>
+                <option value="" disabled selected>Select a restaurant</option>
+                <option value="letoile">L'Étoile (French Fine Dining)</option>
+                <option value="kuro">Kuro Sushi & Sake (Omakase Bar)</option>
+                <option value="hearth">The Hearth & Vine (Wood-fired Grill)</option>
+              </select>
+              <span class="error-hint">Please choose a dining concept.</span>
+            </div>
+
+            <!-- Step 2: Date, Time & Guests -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-date">Date</label>
+                <input type="date" id="res-date" required>
+                <span class="error-hint">Please select a valid date.</span>
+              </div>
+              <div class="form-group">
+                <label for="res-time">Time</label>
+                <select id="res-time" required>
+                  <option value="" disabled selected>Select Time</option>
+                  <option value="17:30">5:30 PM</option>
+                  <option value="18:00">6:00 PM</option>
+                  <option value="18:30">6:30 PM</option>
+                  <option value="19:00">7:00 PM</option>
+                  <option value="19:30">7:30 PM</option>
+                  <option value="20:00">8:00 PM</option>
+                  <option value="20:30">8:30 PM</option>
+                  <option value="21:00">9:00 PM</option>
+                </select>
+                <span class="error-hint">Please select a dining time.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-guests">Guests</label>
+                <input type="number" id="res-guests" min="1" max="12" placeholder="2" required>
+                <span class="error-hint">Between 1 and 12 guests.</span>
+              </div>
+              <div class="form-group">
+                <label for="res-seating">Seating Preference</label>
+                <select id="res-seating">
+                  <option value="Standard" selected>No Preference</option>
+                  <option value="Bar">Chef's Bar Counter</option>
+                  <option value="Window">Window Seat</option>
+                  <option value="Patio">Outdoor Patio</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Step 3: Guest Details -->
+            <div class="form-group">
+              <label for="res-name">Full Name</label>
+              <input type="text" id="res-name" placeholder="John Doe" required minlength="3">
+              <span class="error-hint">Name must be at least 3 characters.</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="res-email">Email Address</label>
+                <input type="email" id="res-email" placeholder="john@example.com" required>
+                <span class="error-hint">Please enter a valid email.</span>
+              </div>
+              <div class="form-group">
+                <label for="res-phone">Phone Number</label>
+                <input type="tel" id="res-phone" placeholder="(555) 000-0000" required pattern="^\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$">
+                <span class="error-hint">Enter a valid 10-digit number.</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+          </form>
+        </div>
+
+        <div class="reservations-info">
+          <div class="glass-card reservations-list-card">
+            <h3>My Bookings</h3>
+            <div id="bookings-container" class="bookings-container">
+              <p class="empty-state">No upcoming bookings. Reserve a table on the left!</p>
+            </div>
+          </div>
+          
+          <div class="glass-card policy-card">
+            <h3>Reservation Policies</h3>
+            <ul>
+              <li>We hold reservations for up to 15 minutes past the booking time.</li>
+              <li>For parties larger than 8, please contact the restaurant group office directly at (555) 010-0000.</li>
+              <li>Omakase dining at Kuro is counter-only and limited to 2 hours.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View: Locations & Contact -->
+    <section id="view-contact" class="view-panel">
+      <div class="section-header">
+        <h1>Locations & Hours</h1>
+        <p>Find our establishments across the region or get in touch with our operations team.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="locations-list">
+          <!-- Will be filled dynamically -->
+        </div>
+
+        <div class="glass-card contact-map-card">
+          <h3>Collective Map Directory</h3>
+          <div class="mock-map">
+            <!-- Custom stylized SVG representing a city district map with locations pinpoints -->
+            <svg viewBox="0 0 400 300" width="100%" height="100%" class="svg-map">
+              <rect width="100%" height="100%" fill="var(--bg-map)" rx="8"/>
+              <path d="M 0 50 Q 150 120 400 80" fill="none" stroke="var(--border-map)" stroke-width="12" opacity="0.4"/>
+              <path d="M 120 0 L 150 300" fill="none" stroke="var(--border-map)" stroke-width="8" opacity="0.4"/>
+              <path d="M 280 0 L 280 300" fill="none" stroke="var(--border-map)" stroke-width="6" opacity="0.4"/>
+              <!-- Pin Letoile -->
+              <g class="map-pin" data-restaurant="letoile" transform="translate(80, 75)">
+                <circle r="20" fill="var(--color-letoile-glow)" opacity="0.3"/>
+                <circle r="8" fill="var(--color-letoile)"/>
+                <text y="-15" text-anchor="middle" font-weight="bold" font-size="10" fill="var(--text-main)">L'Étoile</text>
+              </g>
+              <!-- Pin Kuro -->
+              <g class="map-pin" data-restaurant="kuro" transform="translate(180, 210)">
+                <circle r="20" fill="var(--color-kuro-glow)" opacity="0.3"/>
+                <circle r="8" fill="var(--color-kuro)"/>
+                <text y="-15" text-anchor="middle" font-weight="bold" font-size="10" fill="var(--text-main)">Kuro Sushi</text>
+              </g>
+              <!-- Pin Hearth -->
+              <g class="map-pin" data-restaurant="hearth" transform="translate(300, 110)">
+                <circle r="20" fill="var(--color-hearth-glow)" opacity="0.3"/>
+                <circle r="8" fill="var(--color-hearth)"/>
+                <text y="-15" text-anchor="middle" font-weight="bold" font-size="10" fill="var(--text-main)">Hearth & Vine</text>
+              </g>
+            </svg>
+          </div>
+          <p class="map-hint">Click on a map pin to highlight restaurant information.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Order Cart Drawer -->
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Culinary Order</h3>
+      <button id="close-cart-btn" aria-label="Close cart" class="close-btn">&times;</button>
+    </div>
+    <div id="cart-items-container" class="cart-items-container">
+      <!-- Injected dynamically -->
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span id="cart-subtotal">$0.00</span>
+      </div>
+      <div class="cart-total-row">
+        <span>Delivery / Pickup Fee</span>
+        <span id="cart-fee">$0.00</span>
+      </div>
+      <div class="cart-total-row grand-total">
+        <span>Total</span>
+        <span id="cart-total">$0.00</span>
+      </div>
+      <button id="checkout-btn" class="btn btn-primary btn-block" disabled>Proceed to Checkout</button>
+    </div>
+  </div>
+  <div id="cart-overlay" class="drawer-overlay"></div>
+
+  <!-- Native dialog overlay for Checkout -->
+  <dialog id="checkout-dialog" class="glass-card modal-dialog">
+    <div class="dialog-header">
+      <h2>Complete Your Order</h2>
+      <button id="close-dialog-btn" class="close-btn" aria-label="Close dialog">&times;</button>
+    </div>
+    <form id="checkout-form" novalidate>
+      <div class="form-group">
+        <label for="chk-name">Full Name</label>
+        <input type="text" id="chk-name" required minlength="3">
+        <span class="error-hint">Required (min 3 chars).</span>
+      </div>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label for="chk-type">Order Type</label>
+          <select id="chk-type" required>
+            <option value="pickup" selected>Curbside Pickup</option>
+            <option value="delivery">Premium Courier Delivery</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="chk-phone">Contact Phone</label>
+          <input type="tel" id="chk-phone" required pattern="^\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}$">
+          <span class="error-hint">Enter a valid 10-digit number.</span>
+        </div>
+      </div>
+
+      <div class="form-group" id="delivery-address-group" style="display: none;">
+        <label for="chk-address">Delivery Address</label>
+        <input type="text" id="chk-address" placeholder="123 Gastronomy St, Suite 100">
+        <span class="error-hint">Delivery address is required.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="chk-card">Card Details</label>
+        <input type="text" id="chk-card" placeholder="4111 2222 3333 4444" required pattern="^\d{4}\s?\d{4}\s?\d{4}\s?\d{4}$">
+        <span class="error-hint">Enter a valid 16-digit credit card.</span>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="chk-expiry">Expiry Date</label>
+          <input type="text" id="chk-expiry" placeholder="MM/YY" required pattern="^(0[1-9]|1[0-2])\/?([0-9]{2})$">
+          <span class="error-hint">MM/YY format.</span>
+        </div>
+        <div class="form-group">
+          <label for="chk-cvv">CVV</label>
+          <input type="password" id="chk-cvv" placeholder="123" required pattern="^\d{3,4}$">
+          <span class="error-hint">3 or 4 digits.</span>
+        </div>
+      </div>
+
+      <div class="dialog-actions">
+        <button type="submit" class="btn btn-primary btn-block">Authorize & Pay</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Native dialog overlay for Confirmation -->
+  <dialog id="success-dialog" class="glass-card modal-dialog confirmation-dialog">
+    <div class="success-icon-wrapper">
+      <div class="success-icon-check">✓</div>
+    </div>
+    <h2 id="success-title">Confirmed!</h2>
+    <p id="success-message">Your request has been successfully processed.</p>
+    <div class="receipt-container" id="receipt-details">
+      <!-- Receipts injected here -->
+    </div>
+    <button id="success-close-btn" class="btn btn-primary">Done</button>
+  </dialog>
+
+  <!-- App Data & Scripts -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
